@@ -262,8 +262,8 @@ Sitemap: https://yourdomain.com/sitemap.xml
 themes/nhanoki/
 ├── assets/
 │   ├── css/
-│   │   ├── main.css         # Tất cả style (normalize, Flexoki palette, layout, responsive)
-│   │   ├── font.css          # Open Sans font face
+│   │   ├── main.css         # Tất cả style (normalize, Nhanoki custom palette, layout, responsive)
+│   │   ├── font.css          # Font face cho theme (hỗ trợ font-display: swap)
 │   │   └── components/       # CSS component riêng lẻ (không import mặc định)
 │   └── js/
 │       └── main.js           # Theme toggle, code copy button, newsletter dialog
@@ -301,7 +301,7 @@ themes/nhanoki/
 
 | Mục đích | Cách làm |
 |---|---|
-| **Đổi màu sắc** | Sửa biến CSS (`--flexoki-*`, `--color-*`) trong `assets/css/main.css` |
+| **Đổi màu sắc** | Sửa biến CSS (`--nhanoki-*`, `--color-*`) trong `assets/css/main.css` |
 | **Độ rộng nội dung** | Chỉnh `--wrap-normal` (mặc định `37em`) và `--wrap-wide` (mặc định `54em`) |
 | **Cỡ chữ** | Sửa `font-size` body và các heading trong `main.css` |
 | **Theme code** | Đổi `style` trong `[markup.highlight]` (xem Chroma styles) |
@@ -312,16 +312,16 @@ themes/nhanoki/
 
 ## Nguyên tắc thiết kế
 
-Theme dùng bảng màu [Flexoki](https://github.com/kepano/flexoki) (MIT) bởi Steph Ango. Các token thiết kế chính:
+Theme sử dụng bảng màu và hệ thống token thiết kế độc lập **Nhanoki Palette**. Các token thiết kế chính:
 
 - `--wrap-normal`: độ rộng nội dung mặc định (37em)
 - `--wrap-wide`: độ rộng nội dung rộng (54em)
-- `--font-content`: font stack hệ thống với Open Sans
+- `--font-content`: font stack hệ thống sans-serif
 - `--font-mono`: monospace stack cho code
-- `--line-height`: 1.5
+- `--line-height`: 1.6
 - `--color-tx-normal`, `--color-tx-muted`, `--color-tx-faint`: thang màu chữ
 - Tất cả màu sắc thích ứng qua class `.theme-light` / `.theme-dark`
 
 ## License
 
-Theme sử dụng CSS dựa trên thiết kế của [Steph Ango](https://stephango.com) và bảng màu [Flexoki](https://github.com/kepano/flexoki) (MIT).
+Theme phát triển độc lập cho nhanoki blog dựa trên các quy chuẩn thiết kế minimalism & đọc chữ tối ưu.

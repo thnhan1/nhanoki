@@ -5,8 +5,8 @@
   {{ with index $posts 0 }}
     <p class="muted sb font-bold">Latest</p>
     <h1 class="home-latest-title"><a href="{{ .RelPermalink }}" class="plain">{{ .Title }}</a></h1>
-    <p class="smaller muted">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} minute read</p>
-    <p>{{ .Summary | plainify }} <a href="{{ .RelPermalink }}">Keep reading →</a></p>
+    <p class="smaller">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} minute read</p>
+    <p>{{ $words := split (.Summary | plainify) " " }}{{ delimit (first 24 $words) " " }}{{ if gt (len $words) 24 }}...{{ end }} <a href="{{ .RelPermalink }}">Keep reading →</a></p>
   {{ end }}
 
   <hr>

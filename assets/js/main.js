@@ -1,4 +1,15 @@
 (function () {
+  /* Skeleton loading — add early before DOMContentLoaded for fast assets */
+  function handleSkeleton(el) {
+    if (el.complete || el.dataset.loaded) return;
+    el.classList.add('skeleton');
+    function done() { el.classList.remove('skeleton'); el.dataset.loaded = 'true'; }
+    el.addEventListener('load', done, { once: true });
+    el.addEventListener('error', done, { once: true });
+  }
+
+  document.querySelectorAll('img, iframe').forEach(handleSkeleton);
+
   const stored = localStorage.getItem('theme');
   let current = stored || 'light';
 
@@ -47,5 +58,8 @@
         });
       });
     });
+
+    /* Skeleton loading for images & iframes */
+    document.querySelectorAll('img, iframe').forEach(handleSkeleton);
   });
 })();

@@ -1,8 +1,8 @@
 <ul class="list-plain home-writing">
   {{ range . }}
     <li class="flex">
-      <span class="muted tabular-nums home-writing-date-wide">{{ .Date.Format "January 2, 2006" }}</span>
-      <span class="muted tabular-nums home-writing-date-narrow">{{ .Date.Format "2006-01-02" }}</span>
+      <span class="tabular-nums home-writing-date-wide">{{ .Date.Format "Jan 02, 2006" }}</span>
+      <span class="tabular-nums home-writing-date-narrow">{{ .Date.Format "2006-01" }}</span>
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     </li>
   {{ end }}

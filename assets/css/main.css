@@ -167,18 +167,22 @@ template {
 }
 
 :root {
-    --font-content: "Open Sans", -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans", Segoe UI, Helvetica, Arial, sans-serif;
+    --palette-cream-bg: #fffdf5;
+    --palette-charcoal-tx: #333333;
+    --palette-gray-tx-muted: #666666;
+    --palette-butter-selection: #ffe992;
+    --font-content: -apple-system, BlinkMacSystemFont, Inter, "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
     --font-ui: var(--font-content);
-    --font-mono: ui-monospace, SFMono-Regular, "Cascadia Code", "IBM Plex Mono", "Roboto Mono", "DejaVu Sans Mono", "Liberation Mono", Menlo, Monaco, "Consolas", "Source Code Pro", monospace;
-    --border-radius: 4px;
+    --font-mono: ui-monospace, SFMono-Regular, "Cascadia Code", "IBM Plex Mono", "Roboto Mono", "Liberation Mono", Menlo, Monaco, "Consolas", monospace;
+    --border-radius: 0px;
     --font-small: 0.85em;
     --font-smaller: 0.75em;
     --wrap-wide: 54em;
     --wrap-normal: 37em;
-    --heading-weight: 500;
+    --heading-weight: 600;
     --input-width: 20em;
-    --image-radius: 6px;
-    --line-height: 1.5
+    --image-radius: 0px;
+    --line-height: 1.6
 }
 
 @media(max-width: 860px) {
@@ -196,196 +200,196 @@ template {
 }
 
 :root {
-    --flexoki-black: #100F0F;
-    --flexoki-black-rgb: 16,15,15;
-    --flexoki-paper: #FFFCF0;
-    --flexoki-paper-rgb: 254,252,240;
-    --flexoki-200-rgb: 206,205,195;
-    --flexoki-50: #F2F0E5;
-    --flexoki-100: #E6E4D9;
-    --flexoki-150: #DAD8CE;
-    --flexoki-200: #CECDC3;
-    --flexoki-300: #B7B5AC;
-    --flexoki-400: #9F9D96;
-    --flexoki-500: #878580;
-    --flexoki-600: #6F6E69;
-    --flexoki-700: #575653;
-    --flexoki-800: #403E3C;
-    --flexoki-850: #343331;
-    --flexoki-900: #282726;
-    --flexoki-950: #1C1B1A;
-    --flexoki-red-50: #FFE1D5;
-    --flexoki-red-100: #FFCABB;
-    --flexoki-red-150: #FDB2A2;
-    --flexoki-red-200: #F89A8A;
-    --flexoki-red-300: #E8705F;
-    --flexoki-red-400: #D14D41;
-    --flexoki-red-500: #C03E35;
-    --flexoki-red-600: #AF3029;
-    --flexoki-red-700: #942822;
-    --flexoki-red-800: #6C201C;
-    --flexoki-red-850: #551B18;
-    --flexoki-red-900: #3E1715;
-    --flexoki-red-950: #261312;
-    --flexoki-orange-50: #FFE7CE;
-    --flexoki-orange-100: #FED3AF;
-    --flexoki-orange-150: #FCC192;
-    --flexoki-orange-200: #F9AE77;
-    --flexoki-orange-300: #EC8B49;
-    --flexoki-orange-400: #DA702C;
-    --flexoki-orange-500: #CB6120;
-    --flexoki-orange-600: #BC5215;
-    --flexoki-orange-700: #9D4310;
-    --flexoki-orange-800: #71320D;
-    --flexoki-orange-850: #59290D;
-    --flexoki-orange-900: #40200D;
-    --flexoki-orange-950: #27180E;
-    --flexoki-yellow-50: #FAEEC6;
-    --flexoki-yellow-100: #F6E2A0;
-    --flexoki-yellow-150: #F1D67E;
-    --flexoki-yellow-200: #ECCB60;
-    --flexoki-yellow-300: #DFB431;
-    --flexoki-yellow-400: #D0A215;
-    --flexoki-yellow-500: #BE9207;
-    --flexoki-yellow-600: #AD8301;
-    --flexoki-yellow-700: #8E6B01;
-    --flexoki-yellow-800: #664D01;
-    --flexoki-yellow-850: #503D02;
-    --flexoki-yellow-900: #3A2D04;
-    --flexoki-yellow-950: #241E08;
-    --flexoki-green-50: #EDEECF;
-    --flexoki-green-100: #DDE2B2;
-    --flexoki-green-150: #CDD597;
-    --flexoki-green-200: #BEC97E;
-    --flexoki-green-300: #A0AF54;
-    --flexoki-green-400: #879A39;
-    --flexoki-green-500: #768D21;
-    --flexoki-green-600: #66800B;
-    --flexoki-green-700: #536907;
-    --flexoki-green-800: #3D4C07;
-    --flexoki-green-850: #313D07;
-    --flexoki-green-900: #252D09;
-    --flexoki-green-950: #1A1E0C;
-    --flexoki-cyan-50: #DDF1E4;
-    --flexoki-cyan-100: #BFE8D9;
-    --flexoki-cyan-150: #A2DECE;
-    --flexoki-cyan-200: #87D3C3;
-    --flexoki-cyan-300: #5ABDAC;
-    --flexoki-cyan-400: #3AA99F;
-    --flexoki-cyan-500: #2F968D;
-    --flexoki-cyan-600: #24837B;
-    --flexoki-cyan-700: #1C6C66;
-    --flexoki-cyan-800: #164F4A;
-    --flexoki-cyan-850: #143F3C;
-    --flexoki-cyan-900: #122F2C;
-    --flexoki-cyan-950: #101F1D;
-    --flexoki-blue-50: #E1ECEB;
-    --flexoki-blue-100: #C6DDE8;
-    --flexoki-blue-150: #ABCFE2;
-    --flexoki-blue-200: #92BFDB;
-    --flexoki-blue-300: #66A0C8;
-    --flexoki-blue-400: #4385BE;
-    --flexoki-blue-500: #3171B2;
-    --flexoki-blue-600: #205EA6;
-    --flexoki-blue-700: #1A4F8C;
-    --flexoki-blue-800: #163B66;
-    --flexoki-blue-850: #133051;
-    --flexoki-blue-900: #12253B;
-    --flexoki-blue-950: #101A24;
-    --flexoki-purple-50: #F0EAEC;
-    --flexoki-purple-100: #E2D9E9;
-    --flexoki-purple-150: #D3CAE6;
-    --flexoki-purple-200: #C4B9E0;
-    --flexoki-purple-300: #A699D0;
-    --flexoki-purple-400: #8B7EC8;
-    --flexoki-purple-500: #735EB5;
-    --flexoki-purple-600: #5E409D;
-    --flexoki-purple-700: #4F3685;
-    --flexoki-purple-800: #3C2A62;
-    --flexoki-purple-850: #31234E;
-    --flexoki-purple-900: #261C39;
-    --flexoki-purple-950: #1A1623;
-    --flexoki-magenta-50: #FEE4E5;
-    --flexoki-magenta-100: #FCCFDA;
-    --flexoki-magenta-150: #F9B9CF;
-    --flexoki-magenta-200: #F4A4C2;
-    --flexoki-magenta-300: #E47DA8;
-    --flexoki-magenta-400: #CE5D97;
-    --flexoki-magenta-500: #B74583;
-    --flexoki-magenta-600: #A02F6F;
-    --flexoki-magenta-700: #87285E;
-    --flexoki-magenta-800: #641F46;
-    --flexoki-magenta-850: #4F1B39;
-    --flexoki-magenta-900: #39172B;
-    --flexoki-magenta-950: #24131D
+    --nhanoki-black: #100F0F;
+    --nhanoki-black-rgb: 16,15,15;
+    --nhanoki-paper: #FFFCF0;
+    --nhanoki-paper-rgb: 254,252,240;
+    --nhanoki-200-rgb: 206,205,195;
+    --nhanoki-50: #F2F0E5;
+    --nhanoki-100: #E6E4D9;
+    --nhanoki-150: #DAD8CE;
+    --nhanoki-200: #CECDC3;
+    --nhanoki-300: #B7B5AC;
+    --nhanoki-400: #9F9D96;
+    --nhanoki-500: #878580;
+    --nhanoki-600: #6F6E69;
+    --nhanoki-700: #575653;
+    --nhanoki-800: #403E3C;
+    --nhanoki-850: #343331;
+    --nhanoki-900: #282726;
+    --nhanoki-950: #1C1B1A;
+    --nhanoki-red-50: #FFE1D5;
+    --nhanoki-red-100: #FFCABB;
+    --nhanoki-red-150: #FDB2A2;
+    --nhanoki-red-200: #F89A8A;
+    --nhanoki-red-300: #E8705F;
+    --nhanoki-red-400: #D14D41;
+    --nhanoki-red-500: #C03E35;
+    --nhanoki-red-600: #AF3029;
+    --nhanoki-red-700: #942822;
+    --nhanoki-red-800: #6C201C;
+    --nhanoki-red-850: #551B18;
+    --nhanoki-red-900: #3E1715;
+    --nhanoki-red-950: #261312;
+    --nhanoki-orange-50: #FFE7CE;
+    --nhanoki-orange-100: #FED3AF;
+    --nhanoki-orange-150: #FCC192;
+    --nhanoki-orange-200: #F9AE77;
+    --nhanoki-orange-300: #EC8B49;
+    --nhanoki-orange-400: #DA702C;
+    --nhanoki-orange-500: #CB6120;
+    --nhanoki-orange-600: #BC5215;
+    --nhanoki-orange-700: #9D4310;
+    --nhanoki-orange-800: #71320D;
+    --nhanoki-orange-850: #59290D;
+    --nhanoki-orange-900: #40200D;
+    --nhanoki-orange-950: #27180E;
+    --nhanoki-yellow-50: #FAEEC6;
+    --nhanoki-yellow-100: #F6E2A0;
+    --nhanoki-yellow-150: #F1D67E;
+    --nhanoki-yellow-200: #ECCB60;
+    --nhanoki-yellow-300: #DFB431;
+    --nhanoki-yellow-400: #D0A215;
+    --nhanoki-yellow-500: #BE9207;
+    --nhanoki-yellow-600: #AD8301;
+    --nhanoki-yellow-700: #8E6B01;
+    --nhanoki-yellow-800: #664D01;
+    --nhanoki-yellow-850: #503D02;
+    --nhanoki-yellow-900: #3A2D04;
+    --nhanoki-yellow-950: #241E08;
+    --nhanoki-green-50: #EDEECF;
+    --nhanoki-green-100: #DDE2B2;
+    --nhanoki-green-150: #CDD597;
+    --nhanoki-green-200: #BEC97E;
+    --nhanoki-green-300: #A0AF54;
+    --nhanoki-green-400: #879A39;
+    --nhanoki-green-500: #768D21;
+    --nhanoki-green-600: #66800B;
+    --nhanoki-green-700: #536907;
+    --nhanoki-green-800: #3D4C07;
+    --nhanoki-green-850: #313D07;
+    --nhanoki-green-900: #252D09;
+    --nhanoki-green-950: #1A1E0C;
+    --nhanoki-cyan-50: #DDF1E4;
+    --nhanoki-cyan-100: #BFE8D9;
+    --nhanoki-cyan-150: #A2DECE;
+    --nhanoki-cyan-200: #87D3C3;
+    --nhanoki-cyan-300: #5ABDAC;
+    --nhanoki-cyan-400: #3AA99F;
+    --nhanoki-cyan-500: #2F968D;
+    --nhanoki-cyan-600: #24837B;
+    --nhanoki-cyan-700: #1C6C66;
+    --nhanoki-cyan-800: #164F4A;
+    --nhanoki-cyan-850: #143F3C;
+    --nhanoki-cyan-900: #122F2C;
+    --nhanoki-cyan-950: #101F1D;
+    --nhanoki-blue-50: #E1ECEB;
+    --nhanoki-blue-100: #C6DDE8;
+    --nhanoki-blue-150: #ABCFE2;
+    --nhanoki-blue-200: #92BFDB;
+    --nhanoki-blue-300: #66A0C8;
+    --nhanoki-blue-400: #4385BE;
+    --nhanoki-blue-500: #3171B2;
+    --nhanoki-blue-600: #205EA6;
+    --nhanoki-blue-700: #1A4F8C;
+    --nhanoki-blue-800: #163B66;
+    --nhanoki-blue-850: #133051;
+    --nhanoki-blue-900: #12253B;
+    --nhanoki-blue-950: #101A24;
+    --nhanoki-purple-50: #F0EAEC;
+    --nhanoki-purple-100: #E2D9E9;
+    --nhanoki-purple-150: #D3CAE6;
+    --nhanoki-purple-200: #C4B9E0;
+    --nhanoki-purple-300: #A699D0;
+    --nhanoki-purple-400: #8B7EC8;
+    --nhanoki-purple-500: #735EB5;
+    --nhanoki-purple-600: #5E409D;
+    --nhanoki-purple-700: #4F3685;
+    --nhanoki-purple-800: #3C2A62;
+    --nhanoki-purple-850: #31234E;
+    --nhanoki-purple-900: #261C39;
+    --nhanoki-purple-950: #1A1623;
+    --nhanoki-magenta-50: #FEE4E5;
+    --nhanoki-magenta-100: #FCCFDA;
+    --nhanoki-magenta-150: #F9B9CF;
+    --nhanoki-magenta-200: #F4A4C2;
+    --nhanoki-magenta-300: #E47DA8;
+    --nhanoki-magenta-400: #CE5D97;
+    --nhanoki-magenta-500: #B74583;
+    --nhanoki-magenta-600: #A02F6F;
+    --nhanoki-magenta-700: #87285E;
+    --nhanoki-magenta-800: #641F46;
+    --nhanoki-magenta-850: #4F1B39;
+    --nhanoki-magenta-900: #39172B;
+    --nhanoki-magenta-950: #24131D
 }
 
 :root,.theme-light {
-    --color-bg-primary: var(--flexoki-paper);
-    --color-bg-primary-rgb: var(--flexoki-paper-rgb);
-    --color-inverted-rgb: var(--flexoki-black-rgb);
-    --color-bg-secondary: var(--flexoki-50);
-    --color-tx-normal: var(--flexoki-black);
-    --color-tx-normal-rgb: var(--flexoki-black-rgb);
-    --color-tx-muted: var(--flexoki-600);
-    --color-tx-faint: var(--flexoki-300);
-    --color-ui-normal: var(--flexoki-100);
-    --color-ui-hover: var(--flexoki-150);
-    --color-ui-active: var(--flexoki-200);
-    --color-highlight: var(--flexoki-yellow-100);
-    --color-action: var(--flexoki-cyan-600);
-    --color-bg-hover: var(--flexoki-cyan-50);
-    --color-selection: rgba(187,220,206,0.3);
-    --color-re: var(--flexoki-red-600);
-    --color-re-hover: var(--flexoki-red-400);
-    --color-or: var(--flexoki-orange-600);
-    --color-or-hover: var(--flexoki-orange-400);
-    --color-ye: var(--flexoki-yellow-600);
-    --color-ye-hover: var(--flexoki-yellow-400);
-    --color-gr: var(--flexoki-green-600);
-    --color-gr-hover: var(--flexoki-green-400);
-    --color-cy: var(--flexoki-cyan-600);
-    --color-cy-hover: var(--flexoki-cyan-400);
-    --color-bl: var(--flexoki-blue-600);
-    --color-bl-hover: var(--flexoki-blue-400);
-    --color-pu: var(--flexoki-purple-600);
-    --color-pu-hover: var(--flexoki-purple-400);
-    --color-ma: var(--flexoki-magenta-600);
-    --color-ma-hover: var(--flexoki-magenta-400)
+    --color-bg-primary: var(--palette-cream-bg);
+    --color-bg-primary-rgb: 255,253,245;
+    --color-inverted-rgb: 51,51,51;
+    --color-bg-secondary: #f7f4e9;
+    --color-tx-normal: var(--palette-charcoal-tx);
+    --color-tx-normal-rgb: 51,51,51;
+    --color-tx-muted: var(--palette-gray-tx-muted);
+    --color-tx-faint: #999999;
+    --color-ui-normal: #e5e0d3;
+    --color-ui-hover: #dad4c3;
+    --color-ui-active: #cebfa4;
+    --color-highlight: var(--palette-butter-selection);
+    --color-action: #666666;
+    --color-bg-hover: #f3efe2;
+    --color-selection: var(--palette-butter-selection);
+    --color-re: var(--nhanoki-red-600);
+    --color-re-hover: var(--nhanoki-red-400);
+    --color-or: var(--nhanoki-orange-600);
+    --color-or-hover: var(--nhanoki-orange-400);
+    --color-ye: var(--nhanoki-yellow-600);
+    --color-ye-hover: var(--nhanoki-yellow-400);
+    --color-gr: var(--nhanoki-green-600);
+    --color-gr-hover: var(--nhanoki-green-400);
+    --color-cy: var(--nhanoki-cyan-600);
+    --color-cy-hover: var(--nhanoki-cyan-400);
+    --color-bl: var(--nhanoki-blue-600);
+    --color-bl-hover: var(--nhanoki-blue-400);
+    --color-pu: var(--nhanoki-purple-600);
+    --color-pu-hover: var(--nhanoki-purple-400);
+    --color-ma: var(--nhanoki-magenta-600);
+    --color-ma-hover: var(--nhanoki-magenta-400)
 }
 
 .theme-dark {
-    --color-bg-primary: var(--flexoki-black);
-    --color-bg-primary-rgb: var(--flexoki-black-rgb);
-    --color-inverted-rgb: var(--flexoki-paper-rgb);
-    --color-bg-secondary: var(--flexoki-950);
-    --color-tx-normal: var(--flexoki-200);
-    --color-tx-normal-rgb: var(--flexoki-200-rgb);
-    --color-tx-muted: var(--flexoki-500);
-    --color-tx-faint: var(--flexoki-700);
-    --color-ui-normal: var(--flexoki-900);
-    --color-ui-hover: var(--flexoki-850);
-    --color-ui-active: var(--flexoki-800);
-    --color-highlight: var(--flexoki-yellow-900);
-    --color-action: var(--flexoki-cyan-400);
-    --color-bg-hover: var(--flexoki-cyan-950);
+    --color-bg-primary: var(--nhanoki-black);
+    --color-bg-primary-rgb: var(--nhanoki-black-rgb);
+    --color-inverted-rgb: var(--nhanoki-paper-rgb);
+    --color-bg-secondary: var(--nhanoki-950);
+    --color-tx-normal: var(--nhanoki-200);
+    --color-tx-normal-rgb: var(--nhanoki-200-rgb);
+    --color-tx-muted: var(--nhanoki-500);
+    --color-tx-faint: var(--nhanoki-700);
+    --color-ui-normal: var(--nhanoki-900);
+    --color-ui-hover: var(--nhanoki-850);
+    --color-ui-active: var(--nhanoki-800);
+    --color-highlight: var(--nhanoki-yellow-900);
+    --color-action: var(--nhanoki-cyan-400);
+    --color-bg-hover: var(--nhanoki-cyan-950);
     --color-selection: rgba(30,95,91,0.3);
-    --color-re: var(--flexoki-red-400);
-    --color-re-hover: var(--flexoki-red-600);
-    --color-or: var(--flexoki-orange-400);
-    --color-or-hover: var(--flexoki-orange-600);
-    --color-ye: var(--flexoki-yellow-400);
-    --color-ye-hover: var(--flexoki-yellow-600);
-    --color-gr: var(--flexoki-green-400);
-    --color-gr-hover: var(--flexoki-green-600);
-    --color-cy: var(--flexoki-cyan-400);
-    --color-cy-hover: var(--flexoki-cyan-600);
-    --color-bl: var(--flexoki-blue-400);
-    --color-bl-hover: var(--flexoki-blue-600);
-    --color-pu: var(--flexoki-purple-400);
-    --color-pu-hover: var(--flexoki-purple-600);
-    --color-ma: var(--flexoki-magenta-400);
-    --color-ma-hover: var(--flexoki-magenta-600)
+    --color-re: var(--nhanoki-red-400);
+    --color-re-hover: var(--nhanoki-red-600);
+    --color-or: var(--nhanoki-orange-400);
+    --color-or-hover: var(--nhanoki-orange-600);
+    --color-ye: var(--nhanoki-yellow-400);
+    --color-ye-hover: var(--nhanoki-yellow-600);
+    --color-gr: var(--nhanoki-green-400);
+    --color-gr-hover: var(--nhanoki-green-600);
+    --color-cy: var(--nhanoki-cyan-400);
+    --color-cy-hover: var(--nhanoki-cyan-600);
+    --color-bl: var(--nhanoki-blue-400);
+    --color-bl-hover: var(--nhanoki-blue-600);
+    --color-pu: var(--nhanoki-purple-400);
+    --color-pu-hover: var(--nhanoki-purple-600);
+    --color-ma: var(--nhanoki-magenta-400);
+    --color-ma-hover: var(--nhanoki-magenta-600)
 }
 
 .bg {
@@ -421,59 +425,59 @@ template {
 }
 
 .bg-black {
-    background-color: var(--flexoki-black)
+    background-color: var(--nhanoki-black)
 }
 
 .bg-paper {
-    background-color: var(--flexoki-paper)
+    background-color: var(--nhanoki-paper)
 }
 
-.bg-flexoki-950 {
-    background-color: var(--flexoki-950)
+.bg-nhanoki-950 {
+    background-color: var(--nhanoki-950)
 }
 
-.bg-flexoki-900 {
-    background-color: var(--flexoki-900)
+.bg-nhanoki-900 {
+    background-color: var(--nhanoki-900)
 }
 
-.bg-flexoki-850 {
-    background-color: var(--flexoki-850)
+.bg-nhanoki-850 {
+    background-color: var(--nhanoki-850)
 }
 
-.bg-flexoki-800 {
-    background-color: var(--flexoki-800)
+.bg-nhanoki-800 {
+    background-color: var(--nhanoki-800)
 }
 
-.bg-flexoki-700 {
-    background-color: var(--flexoki-700)
+.bg-nhanoki-700 {
+    background-color: var(--nhanoki-700)
 }
 
-.bg-flexoki-600 {
-    background-color: var(--flexoki-600)
+.bg-nhanoki-600 {
+    background-color: var(--nhanoki-600)
 }
 
-.bg-flexoki-500 {
-    background-color: var(--flexoki-500)
+.bg-nhanoki-500 {
+    background-color: var(--nhanoki-500)
 }
 
-.bg-flexoki-300 {
-    background-color: var(--flexoki-300)
+.bg-nhanoki-300 {
+    background-color: var(--nhanoki-300)
 }
 
-.bg-flexoki-200 {
-    background-color: var(--flexoki-200)
+.bg-nhanoki-200 {
+    background-color: var(--nhanoki-200)
 }
 
-.bg-flexoki-150 {
-    background-color: var(--flexoki-150)
+.bg-nhanoki-150 {
+    background-color: var(--nhanoki-150)
 }
 
-.bg-flexoki-100 {
-    background-color: var(--flexoki-100)
+.bg-nhanoki-100 {
+    background-color: var(--nhanoki-100)
 }
 
-.bg-flexoki-50 {
-    background-color: var(--flexoki-50)
+.bg-nhanoki-50 {
+    background-color: var(--nhanoki-50)
 }
 
 .bg-re {
@@ -541,67 +545,67 @@ template {
 }
 
 .bg-red-600 {
-    background-color: var(--flexoki-red-600)
+    background-color: var(--nhanoki-red-600)
 }
 
 .bg-orange-600 {
-    background-color: var(--flexoki-orange-600)
+    background-color: var(--nhanoki-orange-600)
 }
 
 .bg-yellow-600 {
-    background-color: var(--flexoki-yellow-600)
+    background-color: var(--nhanoki-yellow-600)
 }
 
 .bg-green-600 {
-    background-color: var(--flexoki-green-600)
+    background-color: var(--nhanoki-green-600)
 }
 
 .bg-cyan-600 {
-    background-color: var(--flexoki-cyan-600)
+    background-color: var(--nhanoki-cyan-600)
 }
 
 .bg-blue-600 {
-    background-color: var(--flexoki-blue-600)
+    background-color: var(--nhanoki-blue-600)
 }
 
 .bg-purple-600 {
-    background-color: var(--flexoki-purple-600)
+    background-color: var(--nhanoki-purple-600)
 }
 
 .bg-magenta-600 {
-    background-color: var(--flexoki-magenta-600)
+    background-color: var(--nhanoki-magenta-600)
 }
 
 .bg-red-400 {
-    background-color: var(--flexoki-red-400)
+    background-color: var(--nhanoki-red-400)
 }
 
 .bg-orange-400 {
-    background-color: var(--flexoki-orange-400)
+    background-color: var(--nhanoki-orange-400)
 }
 
 .bg-yellow-400 {
-    background-color: var(--flexoki-yellow-400)
+    background-color: var(--nhanoki-yellow-400)
 }
 
 .bg-green-400 {
-    background-color: var(--flexoki-green-400)
+    background-color: var(--nhanoki-green-400)
 }
 
 .bg-cyan-400 {
-    background-color: var(--flexoki-cyan-400)
+    background-color: var(--nhanoki-cyan-400)
 }
 
 .bg-blue-400 {
-    background-color: var(--flexoki-blue-400)
+    background-color: var(--nhanoki-blue-400)
 }
 
 .bg-purple-400 {
-    background-color: var(--flexoki-purple-400)
+    background-color: var(--nhanoki-purple-400)
 }
 
 .bg-magenta-400 {
-    background-color: var(--flexoki-magenta-400)
+    background-color: var(--nhanoki-magenta-400)
 }
 
 .gap1 {
@@ -773,8 +777,8 @@ body {
     line-height: var(--line-height);
     padding: 2rem 0 24rem;
     overflow-x: hidden;
-    font-size: 1.6rem;
-    font-size: calc(1.35rem + .15vw);
+    font-size: 1.8rem;
+    font-size: calc(1.55rem + .15vw);
     color: var(--color-tx-normal)
 }
 
@@ -1422,12 +1426,13 @@ h1,h2,h3,h4,h5,h6 {
 }
 
 h1 {
-    font-weight: 500;
-    font-size: 1.75em;
-    font-size: calc(1.2em + .4vw);
+    font-weight: 600;
+    font-size: 1.4em;
+    font-size: calc(1.1em + .2vw);
     letter-spacing: -0.02em;
     line-height: 1.25;
     margin-top: 1.5em;
+    padding-top: 1rem;
     margin-bottom: .25em
 }
 
@@ -1650,6 +1655,7 @@ ul>li::marker {
 
 .home-writing li {
     display: flex;
+    justify-content: space-between;
     gap: 1em;
     align-items: baseline;
     padding: 0.25em 0;
@@ -1658,7 +1664,6 @@ ul>li::marker {
 .home-writing-date-wide {
     display: inline;
     flex-shrink: 0;
-    min-width: 10em;
 }
 
 .home-writing-date-narrow {
@@ -1669,10 +1674,6 @@ ul>li::marker {
 @media(max-width: 860px) {
     .home-writing li {
         gap: 0.75em;
-    }
-
-    .home-writing-date-wide {
-        min-width: 8em;
     }
 }
 
@@ -1894,7 +1895,7 @@ select {
     height: 250px;
     max-height: 70vh;
     font-size: .825em;
-    box-shadow: 0 5px 20px 2px rgba(var(--flexoki-black-rgb), 0.2);
+    box-shadow: 0 5px 20px 2px rgba(var(--nhanoki-black-rgb), 0.2);
     z-index: 9999;
     transition: opacity 250ms ease-in-out;
     animation: fadein 250ms ease-in-out forwards
@@ -1929,7 +1930,7 @@ select {
 
 .theme-dark #popover-wrapper {
     background: var(--color-bg-secondary);
-    box-shadow: 0 5px 20px 2px rgba(var(--flexoki-black-rgb), 1)
+    box-shadow: 0 5px 20px 2px rgba(var(--nhanoki-black-rgb), 1)
 }
 
 #theme-toggle {
@@ -2176,6 +2177,21 @@ main {
     line-height: 2
 }
 
+.newsletter {
+    max-width: var(--wrap-normal);
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    gap: 0.5rem;
+    align-items: baseline;
+    padding-top: 2rem;
+}
+
+.newsletter input[type=email] {
+    flex: 1;
+    margin-bottom: 0;
+}
+
 /* Newsletter thank-you dialog */
 .dialog-overlay {
     position: fixed;
@@ -2221,6 +2237,24 @@ main {
 
 .dialog-box .button:hover {
     background: var(--color-action);
+}
+
+/* Skeleton loading animation */
+@keyframes skeleton-shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.skeleton {
+    background: linear-gradient(90deg, var(--color-bg-secondary) 8%, var(--color-ui-normal) 18%, var(--color-bg-secondary) 33%) !important;
+    background-size: 200% 100% !important;
+    animation: skeleton-shimmer 1.2s infinite ease-in-out !important;
+    border-radius: var(--border-radius);
+    color: transparent !important;
+}
+
+img.skeleton, iframe.skeleton {
+    min-height: 120px;
 }
 
 /* 404 page */

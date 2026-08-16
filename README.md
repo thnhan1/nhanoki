@@ -275,8 +275,8 @@ Sitemap: https://yourdomain.com/sitemap.xml
 themes/nhanoki/
 ├── assets/
 │   ├── css/
-│   │   ├── main.css         # All styles (normalize, Flexoki palette, layout, responsive)
-│   │   ├── font.css          # Open Sans font face
+│   │   ├── main.css         # All styles (normalize, Nhanoki custom palette, layout, responsive)
+│   │   ├── font.css          # Font faces (supports font-display: swap)
 │   │   └── components/       # Standalone component CSS (not imported by default)
 │   └── js/
 │       └── main.js           # Theme toggle, code copy button, newsletter dialog
@@ -314,7 +314,7 @@ themes/nhanoki/
 
 | Goal | How |
 |---|---|
-| **Change colors** | Edit CSS variables (`--flexoki-*`, `--color-*`) in `assets/css/main.css` |
+| **Change colors** | Edit CSS variables (`--nhanoki-*`, `--color-*`) in `assets/css/main.css` |
 | **Content width** | Adjust `--wrap-normal` (default `37em`) and `--wrap-wide` (default `54em`) |
 | **Font size** | Edit body `font-size` and heading sizes in `main.css` |
 | **Code theme** | Change `style` in `[markup.highlight]` (see Chroma styles) |
@@ -325,16 +325,16 @@ themes/nhanoki/
 
 ## Styling principles
 
-This theme uses the [Flexoki](https://github.com/kepano/flexoki) color palette (MIT) by Steph Ango. Key design tokens:
+This theme uses an independent custom design system, **Nhanoki Palette**. Key design tokens:
 
 - `--wrap-normal`: default content width (37em)
 - `--wrap-wide`: wide content width (54em)
-- `--font-content`: system font stack with Open Sans
+- `--font-content`: system sans-serif font stack
 - `--font-mono`: monospace stack for code
-- `--line-height`: 1.5
+- `--line-height`: 1.6
 - `--color-tx-normal`, `--color-tx-muted`, `--color-tx-faint`: text color scale
 - All colors adapt via `.theme-light` / `.theme-dark` classes
 
 ## License
 
-Theme uses CSS based on design by [Steph Ango](https://stephango.com) and color palette [Flexoki](https://github.com/kepano/flexoki) (MIT).
+Theme developed independently for nhanoki blog following minimal and readable web design principles.
