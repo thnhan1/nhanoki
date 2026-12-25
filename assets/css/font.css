@@ -1,6 +1,0 @@
-/**
- * System font stack fallback
- */
-:root {
-  --font-system: -apple-system, BlinkMacSystemFont, Inter, "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
-}
