@@ -1,21 +1,23 @@
 {{ define "main" }}
-<div class="wrap">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  
-  {{ if eq .Data.Plural "topics" }}
-    <p class="home-topics">
-      {{ range $i, $e := .Data.Terms.Alphabetical }}{{ if $i }}, {{ end }}<a href="{{ $e.Page.RelPermalink }}">{{ $e.Page.Title }}</a>{{ end }}
-    </p>
-  {{ else }}
-    <ul class="list-plain home-writing">
-      {{ range .Pages.ByDate.Reverse }}
-        <li class="flex">
-          <span class="tabular-nums home-writing-date">{{ .Date.Format "2006 · 01" }}</span>
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        </li>
-      {{ end }}
-    </ul>
-  {{ end }}
-</div>
+
+  <div class="search-box" data-search-index="{{ `index.json` | relURL }}">
+    <label for="note-search" class="visually-hidden">Search notes</label>
+    <svg class="search-icon" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <input id="note-search" class="search-input" type="search" placeholder="Search notes by title, tag, or content…" autocomplete="off" spellcheck="false">
+  </div>
+  <p id="search-status" class="search-status" aria-live="polite" hidden></p>
+  <ul id="search-results" class="note-list search-results" role="list" hidden></ul>
+
+  <ul class="tag-index" role="list">
+    {{- range .Data.Terms.ByCount -}}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">
+          <span class="tag-index-name">#{{ .Page.Title }}</span>
+          <span class="tag-index-count">{{ .Count }} {{ if eq .Count 1 }}note{{ else }}notes{{ end }}</span>
+        </a>
+      </li>
+    {{- end -}}
+  </ul>
 {{ end }}

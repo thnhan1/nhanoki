@@ -1,8 +1,5 @@
 {{ define "main" }}
-<div class="wrap">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  
   {{ partial "post-listing.html" .Pages.ByDate.Reverse }}
-</div>
 {{ end }}

@@ -1,28 +1,26 @@
 {{ define "main" }}
-<div class="wrap">
-  {{ $posts := (where site.RegularPages "Type" "posts").ByDate.Reverse }}
+  {{- $notes := where site.RegularPages "Section" "in" (slice "posts" "notes") -}}
+  {{- if eq (len $notes) 0 -}}
+    {{- $notes = site.RegularPages -}}
+  {{- end -}}
 
-  {{ with index $posts 0 }}
-    <p class="muted sb font-bold">Latest</p>
-    <h1 class="home-latest-title"><a href="{{ .RelPermalink }}" class="plain">{{ .Title }}</a></h1>
-    <p class="smaller">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} minute read</p>
-    <p>{{ $words := split (.Summary | plainify) " " }}{{ delimit (first 24 $words) " " }}{{ if gt (len $words) 24 }}...{{ end }} <a href="{{ .RelPermalink }}">Keep reading →</a></p>
-  {{ end }}
+  {{- if .Content -}}
+    <div class="home-intro">
+      {{ .Content }}
+    </div>
+  {{- end -}}
 
-  <hr>
+  <section aria-labelledby="notes-heading">
+    <h1 id="notes-heading" class="visually-hidden">{{ site.Title }} — Notes</h1>
+    <p class="section-label">Notes</p>
+    {{ partial "post-listing.html" $notes.ByDate.Reverse }}
+  </section>
 
-  {{ with site.Taxonomies.topics }}
-    <p class="muted sb font-bold"><a href="/topics" class="plain muted">Topics</a></p>
-    <p class="home-topics">
-      {{ range $i, $e := .Alphabetical }}{{ if $i }}, {{ end }}<a href="{{ $e.Page.RelPermalink }}">{{ $e.Page.Title }}</a>{{ end }}
-    </p>
-
-    <hr>
-  {{ end }}
-
-  <p class="muted sb font-bold"><a href="/posts" class="plain muted">Writing</a></p>
-  {{ partial "post-listing.html" $posts }}
-
-
-</div>
+  {{- with site.Taxonomies.tags -}}
+    <nav class="tag-strip" aria-label="Tags">
+      {{- range .Alphabetical -}}
+        <a href="{{ .Page.RelPermalink }}">#{{ .Page.Title }}<span class="tag-count">{{ .Count }}</span></a>
+      {{- end -}}
+    </nav>
+  {{- end -}}
 {{ end }}

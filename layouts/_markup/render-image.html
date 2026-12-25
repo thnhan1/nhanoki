@@ -1,9 +1,25 @@
 {{- $u := urls.Parse .Destination -}}
 {{- $src := .Destination -}}
+{{- $w := 0 -}}
+{{- $h := 0 -}}
 {{- if not $u.IsAbs -}}
   {{- $path := strings.TrimPrefix "./" $u.Path -}}
   {{- with .Page.Resources.GetMatch $path -}}
     {{- $src = .RelPermalink -}}
+    {{- if eq .MediaType.MainType "image" -}}
+      {{- if ne .MediaType.SubType "svg" -}}
+        {{- $w = .Width -}}
+        {{- $h = .Height -}}
+      {{- end -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
-<img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">
+{{- $img := printf `<img src="%s" alt="%s"%s%s loading="lazy" decoding="async">` ($src | safeURL) (.Text | htmlEscape) (cond (gt $w 0) (printf ` width="%d" height="%d"` $w $h) "") (cond (ne .Title "") (printf ` title="%s"` (.Title | htmlEscape)) "") -}}
+{{- if .Title -}}
+<figure>
+  {{ $img | safeHTML }}
+  <figcaption>{{ .Title }}</figcaption>
+</figure>
+{{- else -}}
+{{ $img | safeHTML }}
+{{- end -}}

@@ -1,17 +1,33 @@
 {{ define "main" }}
   <article>
     <h1>{{ .Title }}</h1>
-    
-    <p class="smaller">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} minute read</p>
-    
-    {{ .Content }}
-    
-    {{ with .Params.topics }}
-      <div class="mn2">
-        {{ range . }}
-          <a href="/topics/{{ . | urlize }}" class="tag">{{ . }}</a>
-        {{ end }}
+
+    {{- if not .Date.IsZero -}}
+      <div class="note-meta">
+        <time datetime="{{ .Date.Format `2006-01-02` }}">{{ .Date.Format "2006-01-02" }}</time>
+        <span class="note-meta-sep" aria-hidden="true">·</span>
+        <span>{{ .ReadingTime }} min read</span>
+        {{- with .GetTerms "tags" -}}
+          <span class="note-meta-sep" aria-hidden="true">·</span>
+          <span class="note-tags">
+            {{- range . -}}
+              <a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
+            {{- end -}}
+          </span>
+        {{- end -}}
       </div>
-    {{ end }}
+    {{- end -}}
+
+    {{ .Content }}
+
+    {{- $backURL := "/" -}}
+    {{- $backLabel := "All notes" -}}
+    {{- if and .CurrentSection (ne .CurrentSection site.Home) -}}
+      {{- $backURL = .CurrentSection.RelPermalink -}}
+      {{- $backLabel = printf "Back to %s" .CurrentSection.Title -}}
+    {{- end -}}
+    <div class="note-back">
+      <a href="{{ $backURL }}" class="back-link"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6"/></svg><span>{{ $backLabel }}</span></a>
+    </div>
   </article>
 {{ end }}

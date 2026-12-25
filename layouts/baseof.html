@@ -4,18 +4,14 @@
   {{ partial "head.html" . }}
 </head>
 <body>
-  <header>
+  <a href="#content" class="skip-link visually-hidden">Skip to content</a>
+  <header class="site-header">
     {{ partial "header.html" . }}
   </header>
-  <main>
+  <main id="content" class="site-main" tabindex="-1">
     {{ block "main" . }}{{ end }}
   </main>
-
-  <section>
-      {{ partial "newsletter.html" . }}
-  </section>
-
-  <footer>
+  <footer class="site-footer">
     {{ partial "footer.html" . }}
   </footer>
 </body>

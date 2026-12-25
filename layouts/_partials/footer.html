@@ -1,6 +1,6 @@
-<p class="muted smaller">
-  © {{ now.Format "2006" }} {{ site.Title }} · 
-  {{ with site.Params.social.twitter }}<a href="https://x.com/{{ . }}">X</a> · {{ end }}
-  {{ with site.Params.social.github }}<a href="https://github.com/{{ . }}">GitHub</a> · {{ end }}
-  {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ else }}<a href="{{ "index.xml" | relURL }}">RSS</a>{{ end }}
+<p>
+  © <span id="copyright-year">{{ now.Format "2006" }}</span> {{ site.Title }}
+  {{- with site.Home.OutputFormats.Get "rss" -}}
+    <span class="footer-sep" aria-hidden="true">·</span><a href="{{ .RelPermalink }}">RSS</a>
+  {{- end -}}
 </p>

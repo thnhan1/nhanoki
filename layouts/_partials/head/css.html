@@ -1,18 +1,9 @@
-{{- $fontCSS := resources.Get "css/font.css" }}
-{{- $mainCSS := resources.Get "css/main.css" }}
-{{- if and $fontCSS $mainCSS }}
-  {{- $bundledCSS := slice $fontCSS $mainCSS | resources.Concat "css/bundle.css" }}
-  {{- $opts := dict
-    "minify" (cond hugo.IsDevelopment false true)
-    "sourceMap" (cond hugo.IsDevelopment "linked" "none")
-  }}
-  {{- with $bundledCSS | css.Build $opts }}
-    {{- if hugo.IsDevelopment }}
-      <link rel="stylesheet" href="{{ .RelPermalink }}">
-    {{- else }}
-      {{- with . | fingerprint }}
-        <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
-      {{- end }}
-    {{- end }}
-  {{- end }}
-{{- end }}
+{{- with resources.Get "css/main.css" -}}
+  {{- if hugo.IsDevelopment -}}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
+  {{- else -}}
+    {{- with . | minify | fingerprint -}}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

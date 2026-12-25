@@ -1,9 +1,12 @@
-<ul class="list-plain home-writing">
-  {{ range . }}
-    <li class="flex">
-      <span class="tabular-nums home-writing-date-wide">{{ .Date.Format "Jan 02, 2006" }}</span>
-      <span class="tabular-nums home-writing-date-narrow">{{ .Date.Format "2006-01" }}</span>
+{{- if . -}}
+<ul class="note-list" role="list">
+  {{- range . -}}
+    <li>
+      <time class="note-date" datetime="{{ .Date.Format `2006-01-02` }}">{{ .Date.Format "2006-01-02" }}</time>
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     </li>
-  {{ end }}
+  {{- end -}}
 </ul>
+{{- else -}}
+<p>No notes yet.</p>
+{{- end -}}
