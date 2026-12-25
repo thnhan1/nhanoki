@@ -20,7 +20,7 @@
 
     {{ .Content }}
 
-    {{- $backURL := "/" -}}
+    {{- $backURL := site.Home.RelPermalink -}}
     {{- $backLabel := "All notes" -}}
     {{- if and .CurrentSection (ne .CurrentSection site.Home) -}}
       {{- $backURL = .CurrentSection.RelPermalink -}}
